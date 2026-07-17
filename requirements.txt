@@ -1,0 +1,10 @@
+fastapi==0.115.0
+pika==1.3.2
+redis==5.0.8
+uvicorn==0.30.6
+"""
+Thorugh this file, we can install all the dependencies required for the project using pip.
+
+The command to install the dependencies is:
+
+pip install fastapi uvicorn redis pika
